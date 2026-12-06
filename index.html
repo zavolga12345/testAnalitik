@@ -165,16 +165,39 @@
         }
 
 
-        /* ---------- Для телефона ---------- */
-        @media (max-width: 700px) {
+        @media (max-width: 800px) { 
+            header {
+                flex-direction: column; 
+                gap: 15px; 
+                padding: 15px;
+            }
+
+            .header-left, 
+            .header-center, 
+            .header-right {
+                text-align: center; 
+                width: 100%;
+            }
+
+            .header-left h2 {
+                text-align: center;
+                margin: 0;
+                font-size: 22px;
+            }
+
             .page {
-                flex-direction: column;
+                flex-direction: column; 
                 padding: 20px;
-                margin: 20px;
+                margin: 20px 15px;
             }
 
             .page-img,
             .page-text {
+                width: 100%; 
+            }
+
+            .page-img img {
+                height: 220px;
                 width: 100%;
             }
         }
